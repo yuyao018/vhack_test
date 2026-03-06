@@ -1,0 +1,30 @@
+# The Inclusive Citizen - Voice-Activated Accessibility System
+# Core Dependencies
+
+# Wake-word detection
+pvporcupine==3.0.2
+
+# Voice transcription
+openai-whisper==20231117
+pyaudio==0.2.14
+
+# Vector database and embeddings
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Language model and transformers
+transformers==4.37.2
+torch==2.1.2
+
+# Text-to-speech
+pyttsx3==2.90
+
+# PDF processing
+pypdf2==3.0.1
+
+# Testing frameworks
+hypothesis==6.98.3
+pytest==7.4.4
+
+# Additional utilities
+numpy==1.26.3
